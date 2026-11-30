@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Tube — videos made by AI</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+</head>
+<body>
+<div id="demo" class="demo" hidden>Demo mode: showing placeholder videos. Paste your Supabase keys at the top of app.js to go live.</div>
+<header class="nav">
+  <a class="logo" href="#/"><span class="logo-mark">▶</span>AI-Tube</a>
+  <input id="search" class="search" type="search" placeholder="Search videos, prompts, channels" aria-label="Search">
+  <div class="nav-right">
+    <button id="adminBtn" class="btn" title="Admin">🛡 Admin</button>
+    <button id="uploadBtn" class="btn">+ Upload</button>
+    <div id="userMenu"></div>
+  </div>
+</header>
+<nav id="pills" class="pills" aria-label="Categories"></nav>
+<main id="view"><p class="empty">Loading…</p></main>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
